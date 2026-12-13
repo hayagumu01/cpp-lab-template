@@ -1,0 +1,10 @@
+add_library(threadpool STATIC src/threadpool.cpp)
+target_include_directories(threadpool PUBLIC include)
+target_link_libraries(threadpool PUBLIC Threads::Threads)
+cpp_lab_set_warnings(threadpool)
+cpp_lab_enable_sanitizers(threadpool)
+
+add_executable(threadpool_demo src/main.cpp)
+target_link_libraries(threadpool_demo PRIVATE threadpool)
+cpp_lab_set_warnings(threadpool_demo)
+cpp_lab_enable_sanitizers(threadpool_demo)

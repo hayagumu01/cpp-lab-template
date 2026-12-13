@@ -1,0 +1,6 @@
+add_executable(threadpool_test test_threadpool.cpp)
+target_link_libraries(threadpool_test PRIVATE threadpool)
+cpp_lab_set_warnings(threadpool_test)
+cpp_lab_enable_sanitizers(threadpool_test)
+
+add_test(NAME threadpool_test COMMAND threadpool_test)
