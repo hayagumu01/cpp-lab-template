@@ -6,3 +6,6 @@ compile_commands.json
 *.o
 *.a
 *.out
+
+# 本地手动编译产物
+exercises/03_complex/complex
