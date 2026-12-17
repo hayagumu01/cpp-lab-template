@@ -1,3 +1,4 @@
 add_subdirectory(01_list)
 add_subdirectory(02_stack_array)
 add_subdirectory(03_complex)
+add_subdirectory(04_string)
